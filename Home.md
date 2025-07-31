@@ -2,7 +2,7 @@
 Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 
 ### Liu Hsi-hai (1834)
-蒼玉洞宋人題名
+金石苑 · 蒼玉洞宋人題名
 
 > 下澣作下󴔹亦創見 (p. 30)
 
