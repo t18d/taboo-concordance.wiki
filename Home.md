@@ -1,6 +1,11 @@
 \* Pre-modern works are cited from the earliest edition available; see [Checklist of 
 Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 
+### Huang Yi-lung (forthcoming)
+『E考據與文史研究』
+
+> 洪武『蘇州府志』乾隆刻本：9個「􁕉」、4個「󳻮」
+
 ### Liu Hsi-hai (1834)
 金石苑 · 蒼玉洞宋人題名
 
