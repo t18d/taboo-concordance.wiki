@@ -31,6 +31,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 
 > [42] 在其後的流傳過程中，“敬慎”篇名或有涉及避諱問題者，如《玉海》卷五五、卷九〇皆引作“敬謹”
 
+### Wang and Chou (2011)
+「隋代避諱釋例——以隋代墓誌銘爲主體材料」
+
 ### Yang Pao-chung (2018)
 『疑難字三考』
 
