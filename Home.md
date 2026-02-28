@@ -7,6 +7,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Ch’en Pin-pin (2025)
 「秦莊襄王避諱及相關問題研究」
 
+## Ch’en Wei (2015)
+「秦避諱“正”字問題再考察」
+
 ### Ch’iu Chin-chia (2014)
 「遼道宗“壽隆”年號探源」
 
