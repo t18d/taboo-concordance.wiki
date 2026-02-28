@@ -19,6 +19,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 
 > 之謙按以潘爲澣或取左傳遺之潘沐意 (補寰宇訪碑錄 iv 34)
 
+### Su P’eng (2011)
+「原本《玉篇》避諱字“統”、“綱”發微」
+
 ### Wang T'ien-jan (2019)
 [「說苑」札記](http://www.360doc.com/content/20/0329/17/16123909_902479698.shtml)
 
