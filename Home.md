@@ -1,4 +1,4 @@
-\* Pre-modern works are cited from the earliest edition available; see [Checklist of 
+* Pre-modern works are cited from the earliest edition available; see [Checklist of 
 Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 
 ### Chang Hsiao-feng (2008)
@@ -30,3 +30,6 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 
 ### Yang Pao-chung (2018)
 『疑難字三考』
+
+### Yin Hsiao-pao (2008)
+「唐代避諱研究」
