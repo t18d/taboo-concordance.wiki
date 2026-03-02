@@ -10,6 +10,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Ch’en Wei (2015)
 「秦避諱“正”字問題再考察」
 
+### Chiang and Cheng (2018)
+「遼代避諱問題研究」
+
 ### Ch’iu Chin-chia (2014)
 「遼道宗“壽隆”年號探源」
 
