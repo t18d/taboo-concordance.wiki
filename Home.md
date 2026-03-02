@@ -25,6 +25,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 
 > 之謙按以潘爲澣或取左傳遺之潘沐意 (補寰宇訪碑錄 iv 34)
 
+### Nieh Wei-meng (2018)
+「避諱原理與政治背景：東晉鄭太妃“春”字諱考論」
+
 ### Su P’eng (2011)
 「原本《玉篇》避諱字“統”、“綱”發微」
 
