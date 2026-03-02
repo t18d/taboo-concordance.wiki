@@ -31,6 +31,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Nieh Wei-meng (2018)
 「避諱原理與政治背景：東晉鄭太妃“春”字諱考論」
 
+### Shen Shu-nung (2007)
+『中醫古籍用字研究』
+
 ### Su P’eng (2011)
 「原本《玉篇》避諱字“統”、“綱”發微」
 
