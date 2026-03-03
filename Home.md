@@ -16,6 +16,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Ch’iu Chin-chia (2014)
 「遼道宗“壽隆”年號探源」
 
+### Han Hsiao-mang (1994)
+「西夏避諱制度初探」
+
 ### Huang Yi-lung (forthcoming)
 『E考據與文史研究』
 
