@@ -34,6 +34,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Shen Shu-nung (2007)
 『中醫古籍用字研究』
 
+### Shen Shu-nung (2019)
+「敦煌卷子S.202中兩個重要的隱在避諱」
+
 ### Su P’eng (2011)
 「原本《玉篇》避諱字“統”、“綱”發微」
 
