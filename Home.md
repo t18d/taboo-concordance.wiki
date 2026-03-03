@@ -52,6 +52,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### T’ang Chün (2006)
 「黑水城文獻《莊子義》考」
 
+### Tu Ch’eng-hui (2023)
+「應縣木塔秘藏中的武則天避諱考析」
+
 ### Wang T'ien-jan (2019)
 [「說苑」札記](http://www.360doc.com/content/20/0329/17/16123909_902479698.shtml)
 
