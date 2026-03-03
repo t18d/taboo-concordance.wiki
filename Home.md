@@ -70,6 +70,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Wang and Chou (2011)
 「隋代避諱釋例——以隋代墓誌銘爲主體材料」
 
+### Yang Chien-ch’iao (2009)
+「“山藥”是由避諱得名的嗎」
+
 ### Yang Pao-chung (2018)
 『疑難字三考』
 
