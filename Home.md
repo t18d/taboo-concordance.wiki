@@ -24,6 +24,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 
 > 洪武『蘇州府志』乾隆刻本：9個「􁕉」、4個「󳻮」
 
+### Li Ch’ang-yü (2023)
+「《蘭亭序帖》之“攬”避諱考」
+
 ### Liu Hsi-hai (1834)
 金石苑 · 蒼玉洞宋人題名
 
