@@ -55,6 +55,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### T’ang Chün (2006)
 「黑水城文獻《莊子義》考」
 
+### Ts’ui Chung-p’ing (1986)
+「古代醫書中的避諱」
+
 ### Tu Ch’eng-hui (2023)
 「應縣木塔秘藏中的武則天避諱考析」
 
