@@ -10,6 +10,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Chang Ju-ch’ing (1997)
 「古醫籍同書異名析因」
 
+### Chang Yü-hsing (2023)
+「北周“虎門學”諱改“露門學”考」
+
 ### Chang Yung-ch’üan (1990)
 「《對<史諱舉例>的一條補充》再補」
 
