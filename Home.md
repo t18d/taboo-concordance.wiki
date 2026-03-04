@@ -10,6 +10,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Chang Ju-ch’ing (1997)
 「古醫籍同書異名析因」
 
+### Chang Yung-ch’üan (1990)
+「《對<史諱舉例>的一條補充》再補」
+
 ### Ch’en Pin-pin (2025)
 「秦莊襄王避諱及相關問題研究」
 
