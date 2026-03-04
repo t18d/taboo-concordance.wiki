@@ -61,6 +61,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### T’ang Chün (2006)
 「黑水城文獻《莊子義》考」
 
+### Tou Huai-yung (2013)
+「略論大型字典對唐諱字形的收錄」
+
 ### Ts’ui Chung-p’ing (1986)
 「古代醫書中的避諱」
 
