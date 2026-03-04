@@ -16,6 +16,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Ch’en Wei (2015)
 「秦避諱“正”字問題再考察」
 
+### Ch’eng Ch’ao-huan (2021)
+「本草藥名中的避諱」
+
 ### Chiang and Cheng (2018)
 「遼代避諱問題研究」
 
