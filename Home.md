@@ -1,6 +1,9 @@
 * Pre-modern works are cited from the earliest edition available; see [Checklist of 
 Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 
+### Chang He-p’ing (1991)
+「明初諱元說析辨」
+
 ### Chang Hsiao-feng (2008)
 「秦諱“正”爲“端”始於二世元年說」
 
