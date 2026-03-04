@@ -45,6 +45,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Li Ting-kuo (1989)
 「古典醫籍中之避諱」
 
+### Li Yü-k’un (1988)
+「觀音之稱不始於唐代避李世民諱」
+
 ### Liu Hsi-hai (1834)
 金石苑 · 蒼玉洞宋人題名
 
