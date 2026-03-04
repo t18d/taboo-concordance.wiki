@@ -22,6 +22,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Ch’eng Ch’ao-huan (2021)
 「本草藥名中的避諱」
 
+### Chia Shu-hsin (2005)
+「劉勰避“衍”諱確鑿無疑」
+
 ### Chiang and Cheng (2018)
 「遼代避諱問題研究」
 
