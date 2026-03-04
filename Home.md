@@ -33,6 +33,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Li Ch’ang-yü (2023)
 「《蘭亭序帖》之“攬”避諱考」
 
+### Li Hsüeh-ming (2001)
+「“至道三年避真宗諱”考」
+
 ### Li Ting-kuo (1989)
 「古典醫籍中之避諱」
 
