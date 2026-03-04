@@ -4,6 +4,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Chang Hsiao-feng (2008)
 「秦諱“正”爲“端”始於二世元年說」
 
+### Chang Ju-ch’ing (1997)
+「古醫籍同書異名析因」
+
 ### Ch’en Pin-pin (2025)
 「秦莊襄王避諱及相關問題研究」
 
