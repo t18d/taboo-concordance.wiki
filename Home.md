@@ -37,6 +37,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Hsia et al. (2023)
 「南宋廣都“龍溪”避諱更名“靈溪”小考」
 
+### Huang Lou (2020)
+「《北史》刻本諱“喜”為“嘉”問題蠡測」
+
 ### Huang Yi-lung (forthcoming)
 『E考據與文史研究』
 
