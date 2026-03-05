@@ -48,6 +48,11 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 
 > 洪武『蘇州府志』乾隆刻本：9個「􁕉」、4個「󳻮」
 
+### K’uang et al. (1909)
+『陶齋藏石記』
+
+> 元恒芝竝合新舊名書之
+
 ### Li Ch’ang-yü (2023)
 「《蘭亭序帖》之“攬”避諱考」
 
