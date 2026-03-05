@@ -107,6 +107,9 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Tou Huai-yung (2013)
 「略論大型字典對唐諱字形的收錄」
 
+### Tou Huai-yung (2024)
+「論六朝俗字與唐諱字形」
+
 ### Ts’ui Chung-p’ing (1986)
 「古代醫書中的避諱」
 
