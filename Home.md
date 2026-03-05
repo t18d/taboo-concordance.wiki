@@ -66,6 +66,11 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Li Yü-k’un (1988)
 「觀音之稱不始於唐代避李世民諱」
 
+### Liu et al. (1384)
+『大明清類天文分野之書』
+
+> 本朝洪武元年改閠爲󹙩
+
 ### Liu Hsi-hai (1834)
 金石苑 · 蒼玉洞宋人題名
 
