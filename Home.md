@@ -113,6 +113,11 @@ Editions](https://github.com/t18d/HuangSupplement/wiki/Checklist-of-Editions).
 ### Tu Ch’eng-hui (2023)
 「應縣木塔秘藏中的武則天避諱考析」
 
+### Tu Yu (801)
+『通典』
+
+> 蓋衆史之長也職無不監
+
 ### Wang Ming-ch’iang (2016)
 「“元氣”與“原氣”考辨」
 
